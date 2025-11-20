@@ -1,7 +1,7 @@
 Welcome to the RAStream wiki!
 # 現在開発中のソフト
 rasberry pi5を有線でpcをモニター代わりにするソフト
-対応OS#
+対応OS
 Linux(rasbian,ubuntu(予定))
 実装予定の機能
 ・有線接続
