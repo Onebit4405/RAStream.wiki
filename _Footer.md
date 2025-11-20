@@ -4,7 +4,7 @@ rasberry pi5を有線でpcをモニター代わりにするソフト
 現在V1の開発中
 ## 対応OS
 rasberry pi 5 Linux(rasbian,ubuntu(V2で開発する予定)) 
-PC　windows
+PC:windows
 ## 実装予定の機能
  - 有線接続
  - bluetooth接続
